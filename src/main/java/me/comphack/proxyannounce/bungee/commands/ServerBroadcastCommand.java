@@ -1,4 +1,4 @@
-package me.comphack.bungeeannounce.bungee.commands;
+package me.comphack.proxyannounce.bungee.commands;
 
 import net.md_5.bungee.api.ChatColor;
 import net.md_5.bungee.api.CommandSender;

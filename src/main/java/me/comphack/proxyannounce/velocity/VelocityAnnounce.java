@@ -3,7 +3,7 @@
  * Velocity Support added by FrancyPro
  *
  * **/
-package me.comphack.bungeeannounce.velocity;
+package me.comphack.proxyannounce.velocity;
 
 import com.google.inject.Inject;
 import com.velocitypowered.api.command.CommandManager;
@@ -14,17 +14,17 @@ import com.velocitypowered.api.plugin.Plugin;
 import com.velocitypowered.api.plugin.annotation.DataDirectory;
 import com.velocitypowered.api.proxy.ProxyServer;
 import lombok.Getter;
-import me.comphack.bungeeannounce.velocity.api.CommandApi;
-import me.comphack.bungeeannounce.velocity.api.ConfigApi;
-import me.comphack.bungeeannounce.velocity.commands.GlobalBroadcastCommand;
-import me.comphack.bungeeannounce.velocity.commands.ServerBroadcastCommand;
+import me.comphack.proxyannounce.velocity.api.CommandApi;
+import me.comphack.proxyannounce.velocity.api.ConfigApi;
+import me.comphack.proxyannounce.velocity.commands.GlobalBroadcastCommand;
+import me.comphack.proxyannounce.velocity.commands.ServerBroadcastCommand;
 import org.slf4j.Logger;
 
 import java.nio.file.Path;
 
 @Plugin(id = "proxyannounce",
         name = "ProxyAnnounce",
-        version = "1.0.1",
+        version = "1.0.2",
         authors = {"COMPHACK"}
 )
 public class VelocityAnnounce {

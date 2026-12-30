@@ -1,7 +1,7 @@
-package me.comphack.bungeeannounce.bungee;
+package me.comphack.proxyannounce.bungee;
 
-import me.comphack.bungeeannounce.bungee.commands.GlobalBroadcastCommand;
-import me.comphack.bungeeannounce.bungee.commands.ServerBroadcastCommand;
+import me.comphack.proxyannounce.bungee.commands.GlobalBroadcastCommand;
+import me.comphack.proxyannounce.bungee.commands.ServerBroadcastCommand;
 import net.md_5.bungee.api.plugin.Plugin;
 import net.md_5.bungee.config.Configuration;
 import net.md_5.bungee.config.ConfigurationProvider;
@@ -27,7 +27,7 @@ public final class BungeeAnnounce extends Plugin {
         }
 
         getLogger().info("Enabled plugin Bungee Announcer [v" + getDescription().getVersion() + "]");
-        getLogger().info("Developed by COMPHACK | A product of Neptune Development");
+        getLogger().info("Developed by COMPHACK | A product of Lumina Games");
 
         //Register the commands
         getProxy().getPluginManager().registerCommand(this, new GlobalBroadcastCommand(configuration));
@@ -37,7 +37,7 @@ public final class BungeeAnnounce extends Plugin {
     @Override
     public void onDisable() {
         getLogger().info("Disabled plugin Bungee Announcer [v" + getDescription().getVersion() + "]");
-        getLogger().info("Developed by COMPHACK | A product of Neptune Development");
+        getLogger().info("Developed by COMPHACK | A product of Lumina Games");
     }
 
 

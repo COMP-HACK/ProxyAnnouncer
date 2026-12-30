@@ -1,4 +1,4 @@
 name: BungeeAnnounce
 version: '${project.version}'
-main: me.comphack.bungeeannounce.bungee.BungeeAnnounce
+main: me.comphack.proxyannounce.bungee.BungeeAnnounce
 author: 'COMPHACK'

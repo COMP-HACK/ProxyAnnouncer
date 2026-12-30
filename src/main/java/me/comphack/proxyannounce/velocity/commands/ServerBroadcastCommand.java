@@ -1,11 +1,11 @@
-package me.comphack.bungeeannounce.velocity.commands;
+package me.comphack.proxyannounce.velocity.commands;
 
 import com.velocitypowered.api.command.CommandSource;
 import com.velocitypowered.api.command.SimpleCommand;
 import com.velocitypowered.api.proxy.Player;
 import com.velocitypowered.api.proxy.server.RegisteredServer;
-import me.comphack.bungeeannounce.velocity.VelocityAnnounce;
-import me.comphack.bungeeannounce.velocity.api.ConfigApi;
+import me.comphack.proxyannounce.velocity.VelocityAnnounce;
+import me.comphack.proxyannounce.velocity.api.ConfigApi;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer;
 
@@ -26,7 +26,7 @@ public class ServerBroadcastCommand implements SimpleCommand {
         String serverName = args[0];
         Optional<RegisteredServer> server = VelocityAnnounce.getInstance().getServer().getServer(serverName);
 
-        if (!server.isPresent()) {
+        if (server.isEmpty()) {
             source.sendMessage(LegacyComponentSerializer.legacy('&').deserialize("&cServer was not found."));
             return;
         }

@@ -1,4 +1,4 @@
-package me.comphack.bungeeannounce.velocity.api;
+package me.comphack.proxyannounce.velocity.api;
 
 import com.velocitypowered.api.command.Command;
 import com.velocitypowered.api.command.CommandManager;

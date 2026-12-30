@@ -1,4 +1,4 @@
-package me.comphack.bungeeannounce.velocity.api;
+package me.comphack.proxyannounce.velocity.api;
 
 import com.github.smuddgge.squishyconfiguration.implementation.YamlConfiguration;
 

@@ -1,10 +1,10 @@
-package me.comphack.bungeeannounce.velocity.commands;
+package me.comphack.proxyannounce.velocity.commands;
 
 import com.velocitypowered.api.command.CommandSource;
 import com.velocitypowered.api.command.SimpleCommand;
 import com.velocitypowered.api.proxy.Player;
-import me.comphack.bungeeannounce.velocity.VelocityAnnounce;
-import me.comphack.bungeeannounce.velocity.api.ConfigApi;
+import me.comphack.proxyannounce.velocity.VelocityAnnounce;
+import me.comphack.proxyannounce.velocity.api.ConfigApi;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer;
 
